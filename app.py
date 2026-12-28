@@ -378,7 +378,8 @@ if uploaded_file is not None:
                         model=model,
                         test_transform=transform,
                         class_names=class_names,
-                        device=device
+                        device=device,
+                        model_name=model_name
                     )
 
                     st.success(
